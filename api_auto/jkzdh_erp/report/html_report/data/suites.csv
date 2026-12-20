@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Tue Jun 10 19:24:16 CST 2025","Tue Jun 10 19:24:16 CST 2025","70","testcases","test_runner","TestRunner","","","ID:1 -- 成功获取验证码",""
+"passed","Tue Jun 10 19:24:16 CST 2025","Tue Jun 10 19:24:16 CST 2025","261","testcases","test_runner","TestRunner","","","ID:2 -- 用户登录成功",""
+"passed","Tue Jun 10 19:24:16 CST 2025","Tue Jun 10 19:24:16 CST 2025","149","testcases","test_runner","TestRunner","","","ID:3 -- 成功查询采购订单",""

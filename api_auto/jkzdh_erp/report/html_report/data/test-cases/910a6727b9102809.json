@@ -1,0 +1,210 @@
+{
+  "uid" : "910a6727b9102809",
+  "name" : "ID:1 -- 成功获取验证码",
+  "fullName" : "testcases.test_runner.TestRunner#test_case",
+  "historyId" : "fe293bc002c6c00e3a50a8a3ff16836e",
+  "time" : {
+    "start" : 1749554656039,
+    "stop" : 1749554656109,
+    "duration" : 70
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "destroy_data",
+    "time" : {
+      "start" : 1749554656036,
+      "stop" : 1749554656036,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "1.解析请求数据",
+      "time" : {
+        "start" : 1749554656043,
+        "stop" : 1749554656045,
+        "duration" : 2
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "c9cae04a6b733711",
+        "name" : "解析数据结果",
+        "source" : "c9cae04a6b733711.attach",
+        "type" : "text/plain",
+        "size" : 140
+      } ],
+      "parameters" : [ {
+        "name" : "case",
+        "value" : "{'id': 1, 'feature': '登录', 'story': '获取验证码', 'title': '成功获取验证码', 'method': 'get', 'path': '/auth/captcha', 'headers': None, 'params': None, 'data': None, 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"sn\": \"$..sn\",\"image\":\"$..image\"}', 'sqlExData': None, 'is_true': True}"
+      } ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "2.发送HTTP请求",
+      "time" : {
+        "start" : 1749554656045,
+        "stop" : 1749554656105,
+        "duration" : 60
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "method",
+        "value" : "'get'"
+      }, {
+        "name" : "url",
+        "value" : "'http://1.95.210.32:9005/auth/captcha'"
+      }, {
+        "name" : "headers",
+        "value" : "None"
+      }, {
+        "name" : "params",
+        "value" : "None"
+      }, {
+        "name" : "data",
+        "value" : "None"
+      }, {
+        "name" : "json",
+        "value" : "None"
+      }, {
+        "name" : "files",
+        "value" : "None"
+      } ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "3.HTTP响应断言",
+      "time" : {
+        "start" : 1749554656105,
+        "stop" : 1749554656107,
+        "duration" : 2
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "case",
+        "value" : "{'id': 1, 'feature': '登录', 'story': '获取验证码', 'title': '成功获取验证码', 'method': 'get', 'path': '/auth/captcha', 'headers': None, 'params': None, 'data': None, 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"sn\": \"$..sn\",\"image\":\"$..image\"}', 'sqlExData': None, 'is_true': True}"
+      }, {
+        "name" : "res",
+        "value" : "<Response [200]>"
+      } ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "4.JSON提取",
+      "time" : {
+        "start" : 1749554656107,
+        "stop" : 1749554656108,
+        "duration" : 1
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ {
+      "uid" : "4a99bbe22b262686",
+      "name" : "log",
+      "source" : "4a99bbe22b262686.txt",
+      "type" : "text/plain",
+      "size" : 6800
+    } ],
+    "parameters" : [ ],
+    "attachmentsCount" : 2,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true,
+    "stepsCount" : 4
+  },
+  "afterStages" : [ {
+    "name" : "destroy_data::0",
+    "time" : {
+      "start" : 1749554656534,
+      "stop" : 1749554656649,
+      "duration" : 115
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "登录"
+  }, {
+    "name" : "story",
+    "value" : "获取验证码"
+  }, {
+    "name" : "tag",
+    "value" : "flaky(reruns=3)"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases"
+  }, {
+    "name" : "suite",
+    "value" : "test_runner"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRunner"
+  }, {
+    "name" : "host",
+    "value" : "LAPTOP-J99CE7C3"
+  }, {
+    "name" : "thread",
+    "value" : "34384-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.test_runner"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'id': 1, 'feature': '登录', 'story': '获取验证码', 'title': '成功获取验证码', 'method': 'get', 'path': '/auth/captcha', 'headers': None, 'params': None, 'data': None, 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"sn\": \"$..sn\",\"image\":\"$..image\"}', 'sqlExData': None, 'is_true': True}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "flaky(reruns=3)" ]
+  },
+  "source" : "910a6727b9102809.json",
+  "parameterValues" : [ "{'id': 1, 'feature': '登录', 'story': '获取验证码', 'title': '成功获取验证码', 'method': 'get', 'path': '/auth/captcha', 'headers': None, 'params': None, 'data': None, 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"sn\": \"$..sn\",\"image\":\"$..image\"}', 'sqlExData': None, 'is_true': True}" ]
+}

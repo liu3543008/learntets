@@ -1,0 +1,210 @@
+{
+  "uid" : "b5e90fefd14c8548",
+  "name" : "ID:2 -- 用户登录成功",
+  "fullName" : "testcases.test_runner.TestRunner#test_case",
+  "historyId" : "a790d085c4c18a1f17936587e8a61621",
+  "time" : {
+    "start" : 1749554656115,
+    "stop" : 1749554656376,
+    "duration" : 261
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "destroy_data",
+    "time" : {
+      "start" : 1749554656036,
+      "stop" : 1749554656036,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "1.解析请求数据",
+      "time" : {
+        "start" : 1749554656119,
+        "stop" : 1749554656214,
+        "duration" : 95
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "ceac26fb5889dc3",
+        "name" : "解析数据结果",
+        "source" : "ceac26fb5889dc3.attach",
+        "type" : "text/plain",
+        "size" : 286
+      } ],
+      "parameters" : [ {
+        "name" : "case",
+        "value" : "{'id': 2, 'feature': '登录', 'story': '登录成功', 'title': '用户登录成功', 'method': 'post', 'path': '/auth/login', 'headers': '{\"accept\":\"application/json, text/plain, */*\"}', 'params': None, 'data': '{\"username\":\"1000@admin\",\"password\":\"admin\",\"sn\":get_res_sn_captcha()[\"sn\"],\"captcha\":get_res_sn_captcha()[\"captcha\"]}', 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"token\": \"$..token\"}', 'sqlExData': None, 'is_true': True}"
+      } ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "2.发送HTTP请求",
+      "time" : {
+        "start" : 1749554656214,
+        "stop" : 1749554656369,
+        "duration" : 155
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "method",
+        "value" : "'post'"
+      }, {
+        "name" : "url",
+        "value" : "'http://1.95.210.32:9005/auth/login'"
+      }, {
+        "name" : "headers",
+        "value" : "{'accept': 'application/json, text/plain, */*'}"
+      }, {
+        "name" : "params",
+        "value" : "None"
+      }, {
+        "name" : "data",
+        "value" : "{'username': '1000@admin', 'password': 'admin', 'sn': 'd9bd6fb6fac74973ab7481a22e53ff0a', 'captcha': 'aaaa'}"
+      }, {
+        "name" : "json",
+        "value" : "None"
+      }, {
+        "name" : "files",
+        "value" : "None"
+      } ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "3.HTTP响应断言",
+      "time" : {
+        "start" : 1749554656369,
+        "stop" : 1749554656373,
+        "duration" : 4
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "case",
+        "value" : "{'id': 2, 'feature': '登录', 'story': '登录成功', 'title': '用户登录成功', 'method': 'post', 'path': '/auth/login', 'headers': '{\"accept\":\"application/json, text/plain, */*\"}', 'params': None, 'data': '{\"username\":\"1000@admin\",\"password\":\"admin\",\"sn\":get_res_sn_captcha()[\"sn\"],\"captcha\":get_res_sn_captcha()[\"captcha\"]}', 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"token\": \"$..token\"}', 'sqlExData': None, 'is_true': True}"
+      }, {
+        "name" : "res",
+        "value" : "<Response [200]>"
+      } ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "4.JSON提取",
+      "time" : {
+        "start" : 1749554656374,
+        "stop" : 1749554656376,
+        "duration" : 2
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : false,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ {
+      "uid" : "1521159d945036b8",
+      "name" : "log",
+      "source" : "1521159d945036b8.txt",
+      "type" : "text/plain",
+      "size" : 10573
+    } ],
+    "parameters" : [ ],
+    "attachmentsCount" : 2,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true,
+    "stepsCount" : 4
+  },
+  "afterStages" : [ {
+    "name" : "destroy_data::0",
+    "time" : {
+      "start" : 1749554656534,
+      "stop" : 1749554656649,
+      "duration" : 115
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "登录"
+  }, {
+    "name" : "story",
+    "value" : "登录成功"
+  }, {
+    "name" : "tag",
+    "value" : "flaky(reruns=3)"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases"
+  }, {
+    "name" : "suite",
+    "value" : "test_runner"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRunner"
+  }, {
+    "name" : "host",
+    "value" : "LAPTOP-J99CE7C3"
+  }, {
+    "name" : "thread",
+    "value" : "34384-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.test_runner"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'id': 2, 'feature': '登录', 'story': '登录成功', 'title': '用户登录成功', 'method': 'post', 'path': '/auth/login', 'headers': '{\"accept\":\"application/json, text/plain, */*\"}', 'params': None, 'data': '{\"username\":\"1000@admin\",\"password\":\"admin\",\"sn\":get_res_sn_captcha()[\"sn\"],\"captcha\":get_res_sn_captcha()[\"captcha\"]}', 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"token\": \"$..token\"}', 'sqlExData': None, 'is_true': True}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "flaky(reruns=3)" ]
+  },
+  "source" : "b5e90fefd14c8548.json",
+  "parameterValues" : [ "{'id': 2, 'feature': '登录', 'story': '登录成功', 'title': '用户登录成功', 'method': 'post', 'path': '/auth/login', 'headers': '{\"accept\":\"application/json, text/plain, */*\"}', 'params': None, 'data': '{\"username\":\"1000@admin\",\"password\":\"admin\",\"sn\":get_res_sn_captcha()[\"sn\"],\"captcha\":get_res_sn_captcha()[\"captcha\"]}', 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"token\": \"$..token\"}', 'sqlExData': None, 'is_true': True}" ]
+}

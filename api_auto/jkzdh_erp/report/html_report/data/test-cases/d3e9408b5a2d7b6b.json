@@ -1,0 +1,195 @@
+{
+  "uid" : "d3e9408b5a2d7b6b",
+  "name" : "ID:3 -- 成功查询采购订单",
+  "fullName" : "testcases.test_runner.TestRunner#test_case",
+  "historyId" : "dd00af71434974374bd964bd4d37fdce",
+  "time" : {
+    "start" : 1749554656383,
+    "stop" : 1749554656532,
+    "duration" : 149
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "destroy_data",
+    "time" : {
+      "start" : 1749554656036,
+      "stop" : 1749554656036,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "1.解析请求数据",
+      "time" : {
+        "start" : 1749554656387,
+        "stop" : 1749554656418,
+        "duration" : 31
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "32448cad59dfd35e",
+        "name" : "解析数据结果",
+        "source" : "32448cad59dfd35e.attach",
+        "type" : "text/plain",
+        "size" : 357
+      } ],
+      "parameters" : [ {
+        "name" : "case",
+        "value" : "{'id': 3, 'feature': '采购', 'story': '查询采购订单', 'title': '成功查询采购订单', 'method': 'get', 'path': '/purchase/order/query', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"1af17fde-d82b-456c-a214-d4d1b06d4c8d\"}', 'params': '{\"pageIndex\":1,\"pageSize\":20,\"createStartTime\":\"2025-05-08 00:00:00\",\"createEndTime\":\"2025-06-08 23:59:59\"}', 'data': None, 'json': None, 'files': None, 'check': '[\"code\",\"scName\",\"scCode\"]', 'expected': '[200,\"1121有兢工\",\"800301\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': None, 'sqlExData': None, 'is_true': True}"
+      } ],
+      "attachmentsCount" : 1,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "2.发送HTTP请求",
+      "time" : {
+        "start" : 1749554656419,
+        "stop" : 1749554656467,
+        "duration" : 48
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "method",
+        "value" : "'get'"
+      }, {
+        "name" : "url",
+        "value" : "'http://1.95.210.32:9005/purchase/order/query'"
+      }, {
+        "name" : "headers",
+        "value" : "{'accept': 'application/json, text/plain, */*', 'x-auth-token': '1af17fde-d82b-456c-a214-d4d1b06d4c8d'}"
+      }, {
+        "name" : "params",
+        "value" : "{'pageIndex': 1, 'pageSize': 20, 'createStartTime': '2025-05-08 00:00:00', 'createEndTime': '2025-06-08 23:59:59'}"
+      }, {
+        "name" : "data",
+        "value" : "None"
+      }, {
+        "name" : "json",
+        "value" : "None"
+      }, {
+        "name" : "files",
+        "value" : "None"
+      } ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "3.HTTP响应断言",
+      "time" : {
+        "start" : 1749554656467,
+        "stop" : 1749554656532,
+        "duration" : 65
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "case",
+        "value" : "{'id': 3, 'feature': '采购', 'story': '查询采购订单', 'title': '成功查询采购订单', 'method': 'get', 'path': '/purchase/order/query', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"1af17fde-d82b-456c-a214-d4d1b06d4c8d\"}', 'params': '{\"pageIndex\":1,\"pageSize\":20,\"createStartTime\":\"2025-05-08 00:00:00\",\"createEndTime\":\"2025-06-08 23:59:59\"}', 'data': None, 'json': None, 'files': None, 'check': '[\"code\",\"scName\",\"scCode\"]', 'expected': '[200,\"1121有兢工\",\"800301\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': None, 'sqlExData': None, 'is_true': True}"
+      }, {
+        "name" : "res",
+        "value" : "<Response [200]>"
+      } ],
+      "attachmentsCount" : 0,
+      "shouldDisplayMessage" : false,
+      "hasContent" : true,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ {
+      "uid" : "60620e898018cda0",
+      "name" : "log",
+      "source" : "60620e898018cda0.txt",
+      "type" : "text/plain",
+      "size" : 1868
+    } ],
+    "parameters" : [ ],
+    "attachmentsCount" : 2,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true,
+    "stepsCount" : 3
+  },
+  "afterStages" : [ {
+    "name" : "destroy_data::0",
+    "time" : {
+      "start" : 1749554656534,
+      "stop" : 1749554656649,
+      "duration" : 115
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "feature",
+    "value" : "采购"
+  }, {
+    "name" : "story",
+    "value" : "查询采购订单"
+  }, {
+    "name" : "tag",
+    "value" : "flaky(reruns=3)"
+  }, {
+    "name" : "parentSuite",
+    "value" : "testcases"
+  }, {
+    "name" : "suite",
+    "value" : "test_runner"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestRunner"
+  }, {
+    "name" : "host",
+    "value" : "LAPTOP-J99CE7C3"
+  }, {
+    "name" : "thread",
+    "value" : "34384-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "testcases.test_runner"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "case",
+    "value" : "{'id': 3, 'feature': '采购', 'story': '查询采购订单', 'title': '成功查询采购订单', 'method': 'get', 'path': '/purchase/order/query', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': '{\"pageIndex\":1,\"pageSize\":20,\"createStartTime\":\"2025-05-08 00:00:00\",\"createEndTime\":\"2025-06-08 23:59:59\"}', 'data': None, 'json': None, 'files': None, 'check': '[\"code\",\"scName\",\"scCode\"]', 'expected': '[200,\"1121有兢工\",\"800301\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': None, 'sqlExData': None, 'is_true': True}"
+  } ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ "flaky(reruns=3)" ]
+  },
+  "source" : "d3e9408b5a2d7b6b.json",
+  "parameterValues" : [ "{'id': 3, 'feature': '采购', 'story': '查询采购订单', 'title': '成功查询采购订单', 'method': 'get', 'path': '/purchase/order/query', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': '{\"pageIndex\":1,\"pageSize\":20,\"createStartTime\":\"2025-05-08 00:00:00\",\"createEndTime\":\"2025-06-08 23:59:59\"}', 'data': None, 'json': None, 'files': None, 'check': '[\"code\",\"scName\",\"scCode\"]', 'expected': '[200,\"1121有兢工\",\"800301\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': None, 'sqlExData': None, 'is_true': True}" ]
+}

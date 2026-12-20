@@ -1,0 +1,31 @@
+[ {
+  "uid" : "910a6727b9102809",
+  "name" : "ID:1 -- 成功获取验证码",
+  "time" : {
+    "start" : 1749554656039,
+    "stop" : 1749554656109,
+    "duration" : 70
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "d3e9408b5a2d7b6b",
+  "name" : "ID:3 -- 成功查询采购订单",
+  "time" : {
+    "start" : 1749554656383,
+    "stop" : 1749554656532,
+    "duration" : 149
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "b5e90fefd14c8548",
+  "name" : "ID:2 -- 用户登录成功",
+  "time" : {
+    "start" : 1749554656115,
+    "stop" : 1749554656376,
+    "duration" : 261
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

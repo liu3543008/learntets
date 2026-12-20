@@ -1,0 +1,52 @@
+{
+  "uid" : "ab17fc5a4eb3bca4b216b548c7f9fcbc",
+  "name" : "timeline",
+  "children" : [ {
+    "name" : "LAPTOP-J99CE7C3",
+    "children" : [ {
+      "name" : "34384-MainThread",
+      "children" : [ {
+        "name" : "ID:2 -- 用户登录成功",
+        "uid" : "b5e90fefd14c8548",
+        "parentUid" : "58f77c42d96caf793c41af78f96f243d",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749554656115,
+          "stop" : 1749554656376,
+          "duration" : 261
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 2, 'feature': '登录', 'story': '登录成功', 'title': '用户登录成功', 'method': 'post', 'path': '/auth/login', 'headers': '{\"accept\":\"application/json, text/plain, */*\"}', 'params': None, 'data': '{\"username\":\"1000@admin\",\"password\":\"admin\",\"sn\":get_res_sn_captcha()[\"sn\"],\"captcha\":get_res_sn_captcha()[\"captcha\"]}', 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"token\": \"$..token\"}', 'sqlExData': None, 'is_true': True}" ]
+      }, {
+        "name" : "ID:3 -- 成功查询采购订单",
+        "uid" : "d3e9408b5a2d7b6b",
+        "parentUid" : "58f77c42d96caf793c41af78f96f243d",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749554656383,
+          "stop" : 1749554656532,
+          "duration" : 149
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 3, 'feature': '采购', 'story': '查询采购订单', 'title': '成功查询采购订单', 'method': 'get', 'path': '/purchase/order/query', 'headers': '{\"accept\":\"application/json, text/plain, */*\",\"x-auth-token\":\"{{token}}\"}', 'params': '{\"pageIndex\":1,\"pageSize\":20,\"createStartTime\":\"2025-05-08 00:00:00\",\"createEndTime\":\"2025-06-08 23:59:59\"}', 'data': None, 'json': None, 'files': None, 'check': '[\"code\",\"scName\",\"scCode\"]', 'expected': '[200,\"1121有兢工\",\"800301\"]', 'sql_check': None, 'sql_expected': None, 'jsonExData': None, 'sqlExData': None, 'is_true': True}" ]
+      }, {
+        "name" : "ID:1 -- 成功获取验证码",
+        "uid" : "910a6727b9102809",
+        "parentUid" : "58f77c42d96caf793c41af78f96f243d",
+        "status" : "passed",
+        "time" : {
+          "start" : 1749554656039,
+          "stop" : 1749554656109,
+          "duration" : 70
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "parameters" : [ "{'id': 1, 'feature': '登录', 'story': '获取验证码', 'title': '成功获取验证码', 'method': 'get', 'path': '/auth/captcha', 'headers': None, 'params': None, 'data': None, 'json': None, 'files': None, 'check': '[\"code\"]', 'expected': '[200]', 'sql_check': None, 'sql_expected': None, 'jsonExData': '{\"sn\": \"$..sn\",\"image\":\"$..image\"}', 'sqlExData': None, 'is_true': True}" ]
+      } ],
+      "uid" : "58f77c42d96caf793c41af78f96f243d"
+    } ],
+    "uid" : "cbf3985b59abf3da44126ff712e99c57"
+  } ]
+}
